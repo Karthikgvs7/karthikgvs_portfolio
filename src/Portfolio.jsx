@@ -209,7 +209,7 @@ const CSS = `
 }
 `;
 
-const MARQUEE = ["Python", "SQL", "PyTest", "Teradata", "ETL Validation", "S2T Testing", "Data Quality", "LangChain", "RAG", "FAISS", "Pandas", "Scikit-learn", "Apache Spark", "Azure AI-900"];
+const MARQUEE = ["Python", "SQL", "PyTest", "Teradata", "ETL Validation", "S2T Testing", "Data Quality", "LangChain", "RAG", "FAISS", "Pandas", "Scikit-learn", "Azure AI-900"];
 
 const WORK = [
   {
