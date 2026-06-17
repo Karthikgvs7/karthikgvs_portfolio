@@ -240,8 +240,8 @@ const WORK = [
 const SKILLS = [
   { h: "Languages", items: ["Python", "SQL", "OOP"] },
   { h: "Testing & QA", items: ["PyTest", "Test Automation", "Data Validation", "Regression", "S2T", "DDL", "ETL Validation", "BigData Testing"] },
-  { h: "Libraries & AI", items: ["Pandas", "NumPy", "Scikit-learn", "LangChain", "FAISS", "RAG", "LLMs", "Apache Spark"] },
-  { h: "Tools & Cloud", items: ["GitHub", "Copilot", "Teradata", "VS Code", "PyCharm", "Azure", "Agile"] },
+  { h: "Libraries & AI", items: ["Pandas", "NumPy", "Scikit-learn", "LangChain", "FAISS", "RAG", "LLMs"] },
+  { h: "Tools & Cloud", items: ["GitHub", "Copilot", "Teradata", "VS Code", "PyCharm"] },
 ];
 
 const NAV = [
