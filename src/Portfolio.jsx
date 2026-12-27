@@ -2,24 +2,23 @@ import React, { useState, useEffect, useRef } from "react";
 
 /**
  * Karthik GVS — Portfolio
- * Pastel minimal single-file React component
- * Cool modern fonts + soft color palette
+ * Neutral minimal single-file React component
+ * Clean modern fonts + cool neutral palette
  */
 
 const CSS = `
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap');
 
 .kg {
-  --bg: #F7F5F2;
+  --bg: #F6F7F8;
   --bg-2: #FFFFFF;
-  --bg-3: #F0EDE8;
-  --ink: #2D2A32;
-  --ink-soft: #6B6770;
-  --line: #E8E4DF;
-  --accent: #B8A4E8;
-  --accent-2: #A8D5BA;
-  --accent-3: #F5C6AA;
-  --accent-soft: rgba(184, 164, 232, 0.15);
+  --bg-3: #EEF1F4;
+  --ink: #1F2328;
+  --ink-soft: #5C6570;
+  --line: #E4E7EB;
+  --accent: #6B8AAE;
+  --accent-2: #7BA8C9;
+  --accent-soft: rgba(107, 138, 174, 0.12);
   --display: "Outfit", system-ui, sans-serif;
   --body: "Outfit", system-ui, sans-serif;
   --serif: "Instrument Serif", Georgia, serif;
@@ -46,7 +45,7 @@ const CSS = `
 /* nav */
 .kg header {
   position: sticky; top: 0; z-index: 60;
-  background: color-mix(in srgb, var(--bg) 85%, transparent);
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
   backdrop-filter: blur(16px);
   border-bottom: 1px solid transparent;
   transition: border-color .3s;
@@ -98,8 +97,8 @@ const CSS = `
   font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
   color: var(--ink-soft); background: var(--bg-3); border-radius: 100px; padding: 6px 14px; margin-bottom: 20px;
 }
-.kg .status .pulse { width: 6px; height: 6px; border-radius: 50%; background: var(--accent-2); animation: pulse 2.4s infinite; }
-@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(168,213,186,.4); } 70% { box-shadow: 0 0 0 8px transparent; } 100% { box-shadow: 0 0 0 0 transparent; } }
+.kg .status .pulse { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); animation: pulse 2.4s infinite; }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(107,138,174,.35); } 70% { box-shadow: 0 0 0 8px transparent; } 100% { box-shadow: 0 0 0 0 transparent; } }
 .kg .home-eyebrow { font-size: 0.82rem; font-weight: 500; letter-spacing: 0.04em; color: var(--ink-soft); margin-bottom: 18px; }
 .kg .home-eyebrow b { color: var(--accent); font-weight: 600; }
 .kg .name {
@@ -128,7 +127,7 @@ const CSS = `
   padding: 20px; cursor: pointer; text-align: left; transition: .25s;
   display: flex; flex-direction: column; justify-content: space-between; min-height: 120px;
 }
-.kg .ex-card:hover { border-color: var(--accent); transform: translateY(-4px); background: #FFFcfA; }
+.kg .ex-card:hover { border-color: var(--accent); transform: translateY(-4px); background: #FAFBFC; }
 .kg .ex-card .num { font-size: 0.72rem; font-weight: 600; color: var(--ink-soft); letter-spacing: 0.04em; }
 .kg .ex-card .bot { display: flex; align-items: center; justify-content: space-between; margin-top: 28px; }
 .kg .ex-card .nm { font-weight: 600; font-size: 1.1rem; letter-spacing: -0.02em; }
@@ -159,7 +158,7 @@ const CSS = `
   padding: clamp(24px, 3.5vw, 36px); transition: .25s;
 }
 .kg .work-card + .work-card { margin-top: 16px; }
-.kg .work-card:hover { border-color: var(--accent); background: #FFFcfA; }
+.kg .work-card:hover { border-color: var(--accent); background: #FAFBFC; }
 .kg .wc-top { display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; flex-wrap: wrap; margin-bottom: 22px; }
 .kg .wc-idx { font-size: 0.78rem; font-weight: 600; color: var(--accent); letter-spacing: 0.04em; }
 .kg .wc-title { font-weight: 600; font-size: clamp(1.4rem, 2.8vw, 2rem); letter-spacing: -0.02em; line-height: 1.1; margin-top: 6px; max-width: 24ch; }
